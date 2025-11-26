@@ -1597,3 +1597,281 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2025.11.26-23.06.37:784][ 60]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1350.797485
 [2025.11.26-23.06.38:785][ 63]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
 [2025.11.26-23.06.38:785][ 63]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1351.464600, Update Interval: 318.510681
+[2025.11.26-23.07.14:489][142]LogAudioMixer: Display: FMixerPlatformXAudio2: Changing default audio render device to new device: Role=Console, DeviceName=Speakers (Realtek(R) Audio), InstanceID=1
+[2025.11.26-23.07.14:489][142]LogAudioMixer: Display: Attempt to swap audio render device to new device: '{0.0.0.00000000}.{d855b707-e9d7-4d20-b2b9-4f12158ba951}', because: 'FMixerPlatformXAudio2::OnDefaultRenderDeviceChanged', force=1
+[2025.11.26-23.07.14:543][142]LogAudioMixer: Warning: FMixerPlatformXAudio2::OnCriticalError: 0x88880001: UNKNOWN
+[2025.11.26-23.07.14:688][142]LogAudioMixer: Display: FMixerPlatformXAudio2::PreDeviceSwap - Starting swap to [{0.0.0.00000000}.{d855b707-e9d7-4d20-b2b9-4f12158ba951}]
+[2025.11.26-23.07.14:688][142]LogAudioMixer: Display: FMixerPlatformXAudio2::EnqueueAsyncDeviceSwap - enqueuing async device swap
+[2025.11.26-23.07.14:688][142]LogAudioMixer: Display: FMixerPlatformXAudio2::PerformDeviceSwap - AsyncTask Start. Because=FMixerPlatformXAudio2::OnDefaultRenderDeviceChanged
+[2025.11.26-23.07.15:022][143]LogAudioMixer: Display: FMixerPlatformXAudio2::PostDeviceSwap - successful Swap new Device is (NumChannels=2, SampleRate=48000, DeviceID={0.0.0.00000000}.{d855b707-e9d7-4d20-b2b9-4f12158ba951}, Name=Speakers (Realtek(R) Audio)), Reason=FMixerPlatformXAudio2::OnDefaultRenderDeviceChanged, InstanceID=1, DurationMS=232.47
+[2025.11.26-23.07.15:024][143]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=1
+[2025.11.26-23.07.15:024][143]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=1
+[2025.11.26-23.07.15:025][143]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=1
+[2025.11.26-23.10.15:224][754]LogSlate: Window 'New Level' being destroyed
+[2025.11.26-23.10.15:235][754]Cmd: MAP LOAD FILE="../../../Engine/Content/Maps/Templates/Template_Default.umap" TEMPLATE=1 SHOWPROGRESS=1 FEATURELEVEL=4
+[2025.11.26-23.10.15:253][754]LogWorld: UWorld::CleanupWorld for Lecture01Exercise1, bSessionEnded=true, bCleanupResources=true
+[2025.11.26-23.10.15:253][754]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.26-23.10.15:282][754]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.11.26-23.10.15:284][754]LogUObjectHash: Compacting FUObjectHashTables data took   1.27ms
+[2025.11.26-23.10.15:286][754]LogStreaming: Display: FlushAsyncLoading(599): 1 QueuedPackages, 0 AsyncPackages
+[2025.11.26-23.10.15:289][754]LogAudio: Display: Audio Device (ID: 1) registered with world 'Untitled_3'.
+[2025.11.26-23.10.15:289][754]LogChaosDD: Creating Chaos Debug Draw Scene for world Untitled_3
+[2025.11.26-23.10.15:299][754]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2025.11.26-23.10.15:326][754]LogUObjectHash: Compacting FUObjectHashTables data took   0.85ms
+[2025.11.26-23.10.15:328][754]Cmd: MAP CHECKDEP NOCLEARLOG
+[2025.11.26-23.10.15:328][754]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.173ms to complete.
+[2025.11.26-23.10.15:381][755]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2025.11.26-23.10.37:053][ 33]LogSlate: Window 'Save Level As' being destroyed
+[2025.11.26-23.10.37:261][ 33]LogUObjectHash: Compacting FUObjectHashTables data took   0.84ms
+[2025.11.26-23.10.37:276][ 33]LogSavePackage: Moving output files for package: /Game/LabExercises/Lecture01Exercise1/Lecture01Exercise2
+[2025.11.26-23.10.37:276][ 33]LogSavePackage: Moving '../../../../../../Users/pecan/Documents/CGT 215/github/AustinLewisCGT215LabExcercises/CGT215LabExercises/Saved/Lecture01Exercise2AD966D164FA6B736CB9B8BBD2B251771.tmp' to '../../../../../../Users/pecan/Documents/CGT 215/github/AustinLewisCGT215LabExcercises/CGT215LabExercises/Content/LabExercises/Lecture01Exercise1/Lecture01Exercise2.umap'
+[2025.11.26-23.10.37:304][ 33]LogFileHelpers: Saving map 'Lecture01Exercise2' took 0.238
+[2025.11.26-23.10.37:320][ 33]LogWorld: UWorld::CleanupWorld for Lecture01Exercise2, bSessionEnded=true, bCleanupResources=true
+[2025.11.26-23.10.37:320][ 33]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.26-23.10.37:340][ 33]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.11.26-23.10.37:349][ 33]LogUObjectHash: Compacting FUObjectHashTables data took   0.96ms
+[2025.11.26-23.10.37:349][ 33]LogStreaming: Display: FlushAsyncLoading(600): 1 QueuedPackages, 0 AsyncPackages
+[2025.11.26-23.10.37:352][ 33]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lecture01Exercise2'.
+[2025.11.26-23.10.37:352][ 33]LogChaosDD: Creating Chaos Debug Draw Scene for world Lecture01Exercise2
+[2025.11.26-23.10.37:362][ 33]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2025.11.26-23.10.37:391][ 33]LogUObjectHash: Compacting FUObjectHashTables data took   0.87ms
+[2025.11.26-23.10.37:396][ 33]Cmd: MAP CHECKDEP NOCLEARLOG
+[2025.11.26-23.10.37:396][ 33]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.063ms to complete.
+[2025.11.26-23.10.37:501][ 33]LogContentValidation: Display: Starting to validate 1 assets
+[2025.11.26-23.10.37:501][ 33]LogContentValidation: Enabled validators:
+[2025.11.26-23.10.37:501][ 33]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.11.26-23.10.37:501][ 33]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.11.26-23.10.37:501][ 33]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.11.26-23.10.37:501][ 33]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.11.26-23.10.37:501][ 33]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.11.26-23.10.37:501][ 33]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.11.26-23.10.37:501][ 33]AssetCheck: /Game/LabExercises/Lecture01Exercise1/Lecture01Exercise2 Validating asset
+[2025.11.26-23.10.37:526][ 33]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/pecan/Documents/CGT 215/github/AustinLewisCGT215LabExcercises/CGT215LabExercises/Saved/SourceControl/UncontrolledChangelists.json
+[2025.11.26-23.10.37:539][ 35]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2025.11.26-23.10.42:453][226]LogSlate: Window 'Pick Parent Class' being destroyed
+[2025.11.26-23.10.42:475][226]LogContentBrowser: Deferred new asset file creation: NewBlueprint
+[2025.11.26-23.10.42:481][226]LogContentBrowser: Creating deferred item: NewBlueprint
+[2025.11.26-23.10.42:510][228]LogContentBrowser: Renaming the item being created (Deferred Item: NewBlueprint).
+[2025.11.26-23.10.48:158][511]LogContentBrowser: Attempting asset rename: NewBlueprint -> NewBlueprint
+[2025.11.26-23.10.48:165][511]LogContentBrowser: End creating deferred item NewBlueprint
+[2025.11.26-23.10.51:262][679]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/LabExercises/Lecture01Exercise2/NewBlueprint.NewBlueprint
+[2025.11.26-23.10.51:263][679]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_1
+[2025.11.26-23.11.00:139][169]LogContentBrowser: Attempting asset rename: NewBlueprint -> BP_Hello
+[2025.11.26-23.11.00:327][169]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.11.26-23.11.00:328][169]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LabExercises/Lecture01Exercise2/BP_Hello] ([2] browsable assets)...
+[2025.11.26-23.11.00:328][169]OBJ SavePackage: Finished generating thumbnails for package [/Game/LabExercises/Lecture01Exercise2/BP_Hello]
+[2025.11.26-23.11.00:337][169]LogSavePackage: Moving output files for package: /Game/LabExercises/Lecture01Exercise2/BP_Hello
+[2025.11.26-23.11.00:337][169]LogSavePackage: Moving '../../../../../../Users/pecan/Documents/CGT 215/github/AustinLewisCGT215LabExcercises/CGT215LabExercises/Saved/BP_Hello4D020A3E412E2A5DE1099191A2895659.tmp' to '../../../../../../Users/pecan/Documents/CGT 215/github/AustinLewisCGT215LabExcercises/CGT215LabExercises/Content/LabExercises/Lecture01Exercise2/BP_Hello.uasset'
+[2025.11.26-23.11.00:343][169]LogFileHelpers: InternalPromptForCheckoutAndSave took 15.349 ms (total: 866.736 ms)
+[2025.11.26-23.11.00:400][169]LogUObjectHash: Compacting FUObjectHashTables data took   0.88ms
+[2025.11.26-23.11.00:426][169]LogUObjectHash: Compacting FUObjectHashTables data took   0.86ms
+[2025.11.26-23.11.00:452][169]LogUObjectHash: Compacting FUObjectHashTables data took   0.43ms
+[2025.11.26-23.11.00:609][169]LogContentValidation: Display: Starting to validate 1 assets
+[2025.11.26-23.11.00:609][169]LogContentValidation: Enabled validators:
+[2025.11.26-23.11.00:609][169]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.11.26-23.11.00:609][169]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.11.26-23.11.00:609][169]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.11.26-23.11.00:609][169]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.11.26-23.11.00:609][169]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.11.26-23.11.00:609][169]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.11.26-23.11.00:609][169]AssetCheck: /Game/LabExercises/Lecture01Exercise2/BP_Hello Validating asset
+[2025.11.26-23.11.00:647][169]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/pecan/Documents/CGT 215/github/AustinLewisCGT215LabExcercises/CGT215LabExercises/Saved/SourceControl/UncontrolledChangelists.json
+[2025.11.26-23.11.21:110][370]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_2
+[2025.11.26-23.11.21:239][371]LogPSOHitching: Encountered 50 PSO creation hitches so far (31 graphics, 19 compute). 0 of them were precached.
+[2025.11.26-23.12.19:527][ 12]LogSlate: Window 'Color Picker' being destroyed
+[2025.11.26-23.12.26:949][227]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1699.960571
+[2025.11.26-23.12.27:949][230]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.11.26-23.12.27:949][230]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1700.630859, Update Interval: 310.552704
+[2025.11.26-23.14.11:303][876]LogWorld: UWorld::CleanupWorld for World_1, bSessionEnded=true, bCleanupResources=true
+[2025.11.26-23.14.11:303][876]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.26-23.14.11:358][876]LogUObjectHash: Compacting FUObjectHashTables data took   1.16ms
+[2025.11.26-23.14.15:930][130]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_3
+[2025.11.26-23.14.17:004][178]LogUObjectHash: Compacting FUObjectHashTables data took   0.90ms
+[2025.11.26-23.14.18:254][178]LogSlate: Window 'Delete Assets' being destroyed
+[2025.11.26-23.14.18:302][178]LogUObjectHash: Compacting FUObjectHashTables data took   1.06ms
+[2025.11.26-23.14.18:330][178]LogUObjectHash: Compacting FUObjectHashTables data took   1.12ms
+[2025.11.26-23.14.18:356][178]LogUObjectHash: Compacting FUObjectHashTables data took   0.43ms
+[2025.11.26-23.14.24:930][567]LogUObjectHash: Compacting FUObjectHashTables data took   0.93ms
+[2025.11.26-23.14.24:933][567]LogStreaming: Display: FlushAsyncLoading(601): 1 QueuedPackages, 0 AsyncPackages
+[2025.11.26-23.14.24:935][567]LogChaosDD: Creating Chaos Debug Draw Scene for world Lecture01Exercise1
+[2025.11.26-23.14.24:937][567]LogAssetEditorSubsystem: Opening Asset editor for World /Game/LabExercises/Lecture01Exercise1/Lecture01Exercise1.Lecture01Exercise1
+[2025.11.26-23.14.24:951][567]LogWorld: UWorld::CleanupWorld for Lecture01Exercise2, bSessionEnded=true, bCleanupResources=true
+[2025.11.26-23.14.24:952][567]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.26-23.14.24:976][567]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.11.26-23.14.24:979][567]LogUObjectHash: Compacting FUObjectHashTables data took   1.36ms
+[2025.11.26-23.14.24:980][567]LogWorld: UWorld::CleanupWorld for Lecture01Exercise1, bSessionEnded=true, bCleanupResources=true
+[2025.11.26-23.14.24:980][567]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.26-23.14.25:005][567]LogUObjectHash: Compacting FUObjectHashTables data took   0.86ms
+[2025.11.26-23.14.25:148][567]LogUObjectHash: Compacting FUObjectHashTables data took   0.86ms
+[2025.11.26-23.14.25:151][567]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lecture01Exercise1'.
+[2025.11.26-23.14.25:151][567]LogChaosDD: Creating Chaos Debug Draw Scene for world Lecture01Exercise1
+[2025.11.26-23.14.25:161][567]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2025.11.26-23.14.25:184][567]LogUObjectHash: Compacting FUObjectHashTables data took   0.83ms
+[2025.11.26-23.14.25:189][567]Cmd: MAP CHECKDEP NOCLEARLOG
+[2025.11.26-23.14.25:189][567]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.058ms to complete.
+[2025.11.26-23.14.25:271][569]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2025.11.26-23.14.30:591][865]LogStreaming: Display: FlushAsyncLoading(603): 1 QueuedPackages, 0 AsyncPackages
+[2025.11.26-23.14.30:593][865]LogChaosDD: Creating Chaos Debug Draw Scene for world Lecture01Exercise2
+[2025.11.26-23.14.30:594][865]LogObjectTools: Deleting 1 worlds: /Game/LabExercises/Lecture01Exercise1/Lecture01Exercise2.Lecture01Exercise2
+[2025.11.26-23.14.30:594][865]LogObjectTools: Currently 4 active worlds: /Game/LabExercises/Lecture01Exercise1/Lecture01Exercise1.Lecture01Exercise1, /Engine/Transient.World_0, /Engine/Transient.World_2, /Engine/Transient.World_3
+[2025.11.26-23.14.30:622][865]LogUObjectHash: Compacting FUObjectHashTables data took   1.08ms
+[2025.11.26-23.14.31:842][865]LogSlate: Window 'Delete Assets' being destroyed
+[2025.11.26-23.14.31:850][865]LogWorld: UWorld::CleanupWorld for Lecture01Exercise2, bSessionEnded=true, bCleanupResources=true
+[2025.11.26-23.14.31:850][865]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.26-23.14.31:879][865]LogUObjectHash: Compacting FUObjectHashTables data took   0.92ms
+[2025.11.26-23.14.31:908][865]LogUObjectHash: Compacting FUObjectHashTables data took   0.90ms
+[2025.11.26-23.14.31:933][865]LogUObjectHash: Compacting FUObjectHashTables data took   0.44ms
+[2025.11.26-23.18.07:618][236]LogSlate: Window 'New Level' being destroyed
+[2025.11.26-23.18.07:630][236]Cmd: MAP LOAD FILE="../../../Engine/Content/Maps/Templates/Template_Default.umap" TEMPLATE=1 SHOWPROGRESS=1 FEATURELEVEL=4
+[2025.11.26-23.18.07:647][236]LogWorld: UWorld::CleanupWorld for Lecture01Exercise1, bSessionEnded=true, bCleanupResources=true
+[2025.11.26-23.18.07:647][236]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.26-23.18.07:676][236]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.11.26-23.18.07:679][236]LogUObjectHash: Compacting FUObjectHashTables data took   1.29ms
+[2025.11.26-23.18.07:684][236]LogStreaming: Display: FlushAsyncLoading(604): 1 QueuedPackages, 0 AsyncPackages
+[2025.11.26-23.18.07:686][236]LogAudio: Display: Audio Device (ID: 1) registered with world 'Untitled_4'.
+[2025.11.26-23.18.07:686][236]LogChaosDD: Creating Chaos Debug Draw Scene for world Untitled_4
+[2025.11.26-23.18.07:697][236]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2025.11.26-23.18.07:726][236]LogUObjectHash: Compacting FUObjectHashTables data took   1.04ms
+[2025.11.26-23.18.07:728][236]Cmd: MAP CHECKDEP NOCLEARLOG
+[2025.11.26-23.18.07:728][236]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.163ms to complete.
+[2025.11.26-23.18.07:755][238]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2025.11.26-23.18.38:208][413]LogSlate: Window 'Save Level As' being destroyed
+[2025.11.26-23.18.38:429][413]LogUObjectHash: Compacting FUObjectHashTables data took   1.13ms
+[2025.11.26-23.18.38:444][413]LogSavePackage: Moving output files for package: /Game/LabExercises/Lecture03Exercise1/Lecture03Exercise1
+[2025.11.26-23.18.38:444][413]LogSavePackage: Moving '../../../../../../Users/pecan/Documents/CGT 215/github/AustinLewisCGT215LabExcercises/CGT215LabExercises/Saved/Lecture03Exercise199CFAA124CA2D8CBFDF9CD9EB5FF4458.tmp' to '../../../../../../Users/pecan/Documents/CGT 215/github/AustinLewisCGT215LabExcercises/CGT215LabExercises/Content/LabExercises/Lecture03Exercise1/Lecture03Exercise1.umap'
+[2025.11.26-23.18.38:464][413]LogFileHelpers: Saving map 'Lecture03Exercise1' took 0.243
+[2025.11.26-23.18.38:483][413]LogWorld: UWorld::CleanupWorld for Lecture03Exercise1, bSessionEnded=true, bCleanupResources=true
+[2025.11.26-23.18.38:483][413]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.26-23.18.38:509][413]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.11.26-23.18.38:511][413]LogUObjectHash: Compacting FUObjectHashTables data took   0.93ms
+[2025.11.26-23.18.38:512][413]LogStreaming: Display: FlushAsyncLoading(605): 1 QueuedPackages, 0 AsyncPackages
+[2025.11.26-23.18.38:514][413]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lecture03Exercise1'.
+[2025.11.26-23.18.38:514][413]LogChaosDD: Creating Chaos Debug Draw Scene for world Lecture03Exercise1
+[2025.11.26-23.18.38:525][413]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2025.11.26-23.18.38:552][413]LogUObjectHash: Compacting FUObjectHashTables data took   0.85ms
+[2025.11.26-23.18.38:558][413]Cmd: MAP CHECKDEP NOCLEARLOG
+[2025.11.26-23.18.38:558][413]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.057ms to complete.
+[2025.11.26-23.18.38:660][413]LogContentValidation: Display: Starting to validate 1 assets
+[2025.11.26-23.18.38:660][413]LogContentValidation: Enabled validators:
+[2025.11.26-23.18.38:660][413]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.11.26-23.18.38:660][413]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.11.26-23.18.38:660][413]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.11.26-23.18.38:660][413]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.11.26-23.18.38:660][413]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.11.26-23.18.38:660][413]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.11.26-23.18.38:661][413]AssetCheck: /Game/LabExercises/Lecture03Exercise1/Lecture03Exercise1 Validating asset
+[2025.11.26-23.18.38:686][413]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2071.701660
+[2025.11.26-23.18.38:687][413]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/pecan/Documents/CGT 215/github/AustinLewisCGT215LabExcercises/CGT215LabExercises/Saved/SourceControl/UncontrolledChangelists.json
+[2025.11.26-23.18.38:698][415]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2025.11.26-23.18.38:898][417]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.11.26-23.18.38:898][417]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2071.878662, Update Interval: 332.324585
+[2025.11.26-23.25.05:517][461]LogSlate: Window 'Pick Parent Class' being destroyed
+[2025.11.26-23.25.05:555][461]LogContentBrowser: Deferred new asset file creation: NewBlueprint
+[2025.11.26-23.25.05:562][461]LogContentBrowser: Creating deferred item: NewBlueprint
+[2025.11.26-23.25.05:564][461]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2458.583984
+[2025.11.26-23.25.05:573][462]LogContentBrowser: Renaming the item being created (Deferred Item: NewBlueprint).
+[2025.11.26-23.25.05:715][468]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.11.26-23.25.05:715][468]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2458.710205, Update Interval: 319.025238
+[2025.11.26-23.25.32:735][725]LogContentBrowser: Attempting asset rename: NewBlueprint -> NewBlueprint
+[2025.11.26-23.25.32:742][725]LogContentBrowser: End creating deferred item NewBlueprint
+[2025.11.26-23.25.50:534][750]LogContentBrowser: Attempting asset rename: NewBlueprint -> BP_Construction
+[2025.11.26-23.25.50:672][750]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.11.26-23.25.50:672][750]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LabExercises/Lecture03Exercise1/BP_Construction] ([2] browsable assets)...
+[2025.11.26-23.25.50:672][750]OBJ SavePackage: Finished generating thumbnails for package [/Game/LabExercises/Lecture03Exercise1/BP_Construction]
+[2025.11.26-23.25.50:683][750]LogSavePackage: Moving output files for package: /Game/LabExercises/Lecture03Exercise1/BP_Construction
+[2025.11.26-23.25.50:683][750]LogSavePackage: Moving '../../../../../../Users/pecan/Documents/CGT 215/github/AustinLewisCGT215LabExcercises/CGT215LabExercises/Saved/BP_Construction0F1B971A4DA85FF0E8DED4ABD66A0A8B.tmp' to '../../../../../../Users/pecan/Documents/CGT 215/github/AustinLewisCGT215LabExcercises/CGT215LabExercises/Content/LabExercises/Lecture03Exercise1/BP_Construction.uasset'
+[2025.11.26-23.25.50:688][750]LogFileHelpers: InternalPromptForCheckoutAndSave took 16.170 ms (total: 882.906 ms)
+[2025.11.26-23.25.50:724][750]LogUObjectHash: Compacting FUObjectHashTables data took   1.22ms
+[2025.11.26-23.25.50:750][750]LogUObjectHash: Compacting FUObjectHashTables data took   0.83ms
+[2025.11.26-23.25.50:774][750]LogUObjectHash: Compacting FUObjectHashTables data took   0.42ms
+[2025.11.26-23.25.50:925][750]LogContentValidation: Display: Starting to validate 1 assets
+[2025.11.26-23.25.50:925][750]LogContentValidation: Enabled validators:
+[2025.11.26-23.25.50:925][750]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.11.26-23.25.50:925][750]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.11.26-23.25.50:925][750]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.11.26-23.25.50:925][750]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.11.26-23.25.50:925][750]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.11.26-23.25.50:925][750]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.11.26-23.25.50:925][750]AssetCheck: /Game/LabExercises/Lecture03Exercise1/BP_Construction Validating asset
+[2025.11.26-23.25.50:964][750]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/pecan/Documents/CGT 215/github/AustinLewisCGT215LabExcercises/CGT215LabExercises/Saved/SourceControl/UncontrolledChangelists.json
+[2025.11.26-23.25.52:444][837]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/LabExercises/Lecture03Exercise1/BP_Construction.BP_Construction
+[2025.11.26-23.25.52:444][837]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_4
+[2025.11.26-23.26.11:994][977]LogAudioMixer: Display: FMixerPlatformXAudio2: Changing default audio render device to new device: Role=Console, DeviceName=Headphones (2- JBL Tune 770NC), InstanceID=1
+[2025.11.26-23.26.11:994][977]LogAudioMixer: Display: Attempt to swap audio render device to new device: '{0.0.0.00000000}.{4a9f3fe2-1fd2-4022-b2d5-37131b629d72}', because: 'FMixerPlatformXAudio2::OnDefaultRenderDeviceChanged', force=1
+[2025.11.26-23.26.12:258][977]LogAudioMixer: Display: FMixerPlatformXAudio2::PreDeviceSwap - Starting swap to [{0.0.0.00000000}.{4a9f3fe2-1fd2-4022-b2d5-37131b629d72}]
+[2025.11.26-23.26.12:258][977]LogAudioMixer: Display: FMixerPlatformXAudio2::EnqueueAsyncDeviceSwap - enqueuing async device swap
+[2025.11.26-23.26.12:258][977]LogAudioMixer: Display: FMixerPlatformXAudio2::PerformDeviceSwap - AsyncTask Start. Because=FMixerPlatformXAudio2::OnDefaultRenderDeviceChanged
+[2025.11.26-23.26.12:593][978]LogAudioMixer: Display: FMixerPlatformXAudio2::PostDeviceSwap - successful Swap new Device is (NumChannels=2, SampleRate=48000, DeviceID={0.0.0.00000000}.{4a9f3fe2-1fd2-4022-b2d5-37131b629d72}, Name=Headphones (2- JBL Tune 770NC)), Reason=FMixerPlatformXAudio2::OnDefaultRenderDeviceChanged, InstanceID=1, DurationMS=51.18
+[2025.11.26-23.26.12:593][978]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=1
+[2025.11.26-23.26.12:593][978]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=1
+[2025.11.26-23.26.12:596][978]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=1
+[2025.11.26-23.26.48:752][784]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_5
+[2025.11.26-23.26.48:986][787]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_6
+[2025.11.26-23.27.35:123][114]LogSlate: Took 0.008716 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensedItalic.ttf' (160K)
+[2025.11.26-23.28.12:792][958]LogUObjectHash: Compacting FUObjectHashTables data took   1.20ms
+[2025.11.26-23.28.12:796][958]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/LabExercises/Lecture03Exercise1/Lecture03Exercise1' took 0.050
+[2025.11.26-23.28.12:797][958]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/LabExercises/Lecture03Exercise1/BP_Construction] ([2] browsable assets)...
+[2025.11.26-23.28.12:970][958]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/LabExercises/Lecture03Exercise1/BP_Construction.BP_Construction]
+[2025.11.26-23.28.12:970][958]OBJ SavePackage: Finished generating thumbnails for package [/Game/LabExercises/Lecture03Exercise1/BP_Construction]
+[2025.11.26-23.28.12:986][958]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/LabExercises/Lecture03Exercise1/BP_Construction_Auto1
+[2025.11.26-23.28.12:987][958]LogSavePackage: Moving '../../../../../../Users/pecan/Documents/CGT 215/github/AustinLewisCGT215LabExcercises/CGT215LabExercises/Saved/BP_Construction_Auto1E8A144CB410B9B9D1082E38DF3065C7C.tmp' to '../../../../../../Users/pecan/Documents/CGT 215/github/AustinLewisCGT215LabExcercises/CGT215LabExercises/Saved/Autosaves/Game/LabExercises/Lecture03Exercise1/BP_Construction_Auto1.uasset'
+[2025.11.26-23.28.12:987][958]LogFileHelpers: Auto-saving content packages took 0.190
+[2025.11.26-23.29.37:579][589]LogUObjectHash: Compacting FUObjectHashTables data took   0.89ms
+[2025.11.26-23.29.38:208][621]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.11.26-23.29.38:331][621]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/LabExercises/Lecture03Exercise1/BP_Construction] ([2] browsable assets)...
+[2025.11.26-23.29.38:419][621]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/LabExercises/Lecture03Exercise1/BP_Construction.BP_Construction]
+[2025.11.26-23.29.38:419][621]OBJ SavePackage: Finished generating thumbnails for package [/Game/LabExercises/Lecture03Exercise1/BP_Construction]
+[2025.11.26-23.29.38:435][621]LogSavePackage: Moving output files for package: /Game/LabExercises/Lecture03Exercise1/BP_Construction
+[2025.11.26-23.29.38:436][621]LogSavePackage: Moving '../../../../../../Users/pecan/Documents/CGT 215/github/AustinLewisCGT215LabExcercises/CGT215LabExercises/Saved/BP_Construction01B2F0114B4EC3FB6BDC6FA7B2BC996B.tmp' to '../../../../../../Users/pecan/Documents/CGT 215/github/AustinLewisCGT215LabExcercises/CGT215LabExercises/Content/LabExercises/Lecture03Exercise1/BP_Construction.uasset'
+[2025.11.26-23.29.38:449][621]LogFileHelpers: InternalPromptForCheckoutAndSave took 240.658 ms (total: 1.12 sec)
+[2025.11.26-23.29.38:617][621]LogContentValidation: Display: Starting to validate 1 assets
+[2025.11.26-23.29.38:617][621]LogContentValidation: Enabled validators:
+[2025.11.26-23.29.38:617][621]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.11.26-23.29.38:617][621]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.11.26-23.29.38:617][621]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.11.26-23.29.38:617][621]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.11.26-23.29.38:617][621]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.11.26-23.29.38:617][621]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.11.26-23.29.38:617][621]AssetCheck: /Game/LabExercises/Lecture03Exercise1/BP_Construction Validating asset
+[2025.11.26-23.29.40:718][727]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/LabExercises/Lecture03Exercise1/BP_Construction.BP_Construction_C
+[2025.11.26-23.29.40:718][727]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/LabExercises/Lecture03Exercise1/BP_Construction.BP_Construction_C
+[2025.11.26-23.29.40:720][727]LogActorFactory: Actor Factory spawned Blueprint /Game/LabExercises/Lecture03Exercise1/BP_Construction.BP_Construction as actor: BP_Construction_C /Game/LabExercises/Lecture03Exercise1/Lecture03Exercise1.Lecture03Exercise1:PersistentLevel.BP_Construction_C_0
+[2025.11.26-23.29.40:721][727]LogActorFactory: Actor Factory spawned Blueprint /Game/LabExercises/Lecture03Exercise1/BP_Construction.BP_Construction as actor: BP_Construction_C /Game/LabExercises/Lecture03Exercise1/Lecture03Exercise1.Lecture03Exercise1:PersistentLevel.BP_Construction_C_0
+[2025.11.26-23.29.41:680][783]LogUObjectHash: Compacting FUObjectHashTables data took   1.08ms
+[2025.11.26-23.29.41:682][783]LogEditorActor: Deleted 0 Actors (0.030 secs)
+[2025.11.26-23.29.41:687][783]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/LabExercises/Lecture03Exercise1/BP_Construction.BP_Construction_C
+[2025.11.26-23.29.41:687][783]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/LabExercises/Lecture03Exercise1/BP_Construction.BP_Construction_C
+[2025.11.26-23.29.41:689][783]LogActorFactory: Actor Factory spawned Blueprint /Game/LabExercises/Lecture03Exercise1/BP_Construction.BP_Construction as actor: BP_Construction_C /Game/LabExercises/Lecture03Exercise1/Lecture03Exercise1.Lecture03Exercise1:PersistentLevel.BP_Construction_C_1
+[2025.11.26-23.29.41:690][783]LogActorFactory: Actor Factory spawned Blueprint /Game/LabExercises/Lecture03Exercise1/BP_Construction.BP_Construction as actor: BP_Construction_C /Game/LabExercises/Lecture03Exercise1/Lecture03Exercise1.Lecture03Exercise1:PersistentLevel.BP_Construction_C_1
+[2025.11.26-23.29.44:806][965]Cmd: CAMERA ALIGN ACTIVEVIEWPORTONLY
+[2025.11.26-23.30.37:999][517]LogStreaming: Display: FlushAsyncLoading(606): 1 QueuedPackages, 0 AsyncPackages
+[2025.11.26-23.30.50:732][  5]LogSlate: Window 'Save Level As' being destroyed
+[2025.11.26-23.30.53:406][152]LogUObjectHash: Compacting FUObjectHashTables data took   1.01ms
+[2025.11.26-23.30.53:416][152]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.11.26-23.30.53:568][152]LogUObjectHash: Compacting FUObjectHashTables data took   0.45ms
+[2025.11.26-23.30.53:582][152]LogSavePackage: Moving output files for package: /Game/LabExercises/Lecture03Exercise1/Lecture03Exercise1
+[2025.11.26-23.30.53:583][152]LogSavePackage: Moving '../../../../../../Users/pecan/Documents/CGT 215/github/AustinLewisCGT215LabExcercises/CGT215LabExercises/Saved/Lecture03Exercise190127A974F9397129E1088AF50BEE233.tmp' to '../../../../../../Users/pecan/Documents/CGT 215/github/AustinLewisCGT215LabExcercises/CGT215LabExercises/Content/LabExercises/Lecture03Exercise1/Lecture03Exercise1.umap'
+[2025.11.26-23.30.53:591][152]LogFileHelpers: Saving map 'Lecture03Exercise1' took 0.065
+[2025.11.26-23.30.53:603][152]LogFileHelpers: InternalPromptForCheckoutAndSave took 186.900 ms (total: 1.31 sec)
+[2025.11.26-23.30.53:739][152]LogContentValidation: Display: Starting to validate 1 assets
+[2025.11.26-23.30.53:739][152]LogContentValidation: Enabled validators:
+[2025.11.26-23.30.53:739][152]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.11.26-23.30.53:739][152]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.11.26-23.30.53:739][152]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.11.26-23.30.53:739][152]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.11.26-23.30.53:739][152]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.11.26-23.30.53:739][152]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.11.26-23.30.53:739][152]AssetCheck: /Game/LabExercises/Lecture03Exercise1/Lecture03Exercise1 Validating asset
+[2025.11.26-23.30.55:766][215]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2808.782715
+[2025.11.26-23.30.56:766][218]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.11.26-23.30.56:766][218]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2809.450195, Update Interval: 328.272339

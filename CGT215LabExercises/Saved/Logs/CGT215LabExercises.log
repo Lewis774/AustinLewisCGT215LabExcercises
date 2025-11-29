@@ -1718,3 +1718,246 @@ LogConfig: Set CVar [[r.VRS.EnableSoftware:1]]
 [2025.11.29-17.20.39:363][559]LogUObjectHash: Compacting FUObjectHashTables data took   0.90ms
 [2025.11.29-17.20.39:432][561]LogPlayLevel: Display: Destroying online subsystem :Context_11
 [2025.11.29-17.20.46:103][944]LogUObjectHash: Compacting FUObjectHashTables data took   0.97ms
+[2025.11.29-17.21.14:328][613]LogSlate: Window 'New Level' being destroyed
+[2025.11.29-17.21.14:339][613]Cmd: MAP LOAD FILE="../../../Engine/Content/Maps/Templates/Template_Default.umap" TEMPLATE=1 SHOWPROGRESS=1 FEATURELEVEL=4
+[2025.11.29-17.21.14:389][613]LogWorld: UWorld::CleanupWorld for World_8, bSessionEnded=true, bCleanupResources=true
+[2025.11.29-17.21.14:389][613]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.29-17.21.14:413][613]LogWorld: UWorld::CleanupWorld for Lecture07Exercise1, bSessionEnded=true, bCleanupResources=true
+[2025.11.29-17.21.14:413][613]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.29-17.21.14:439][613]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.11.29-17.21.14:441][613]LogUObjectHash: Compacting FUObjectHashTables data took   0.99ms
+[2025.11.29-17.21.14:446][613]LogStreaming: Display: FlushAsyncLoading(604): 1 QueuedPackages, 0 AsyncPackages
+[2025.11.29-17.21.14:449][613]LogAudio: Display: Audio Device (ID: 1) registered with world 'Untitled_3'.
+[2025.11.29-17.21.14:449][613]LogChaosDD: Creating Chaos Debug Draw Scene for world Untitled_3
+[2025.11.29-17.21.14:503][613]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2025.11.29-17.21.14:529][613]LogUObjectHash: Compacting FUObjectHashTables data took   0.87ms
+[2025.11.29-17.21.14:531][613]Cmd: MAP CHECKDEP NOCLEARLOG
+[2025.11.29-17.21.14:531][613]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.169ms to complete.
+[2025.11.29-17.21.14:581][613]LogUObjectHash: Compacting FUObjectHashTables data took   0.91ms
+[2025.11.29-17.21.14:606][614]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2025.11.29-17.21.29:369][276]LogSlate: Window 'New Level' being destroyed
+[2025.11.29-17.21.29:380][276]Cmd: MAP LOAD FILE="../../../Engine/Content/Maps/Templates/Template_Default.umap" TEMPLATE=1 SHOWPROGRESS=1 FEATURELEVEL=4
+[2025.11.29-17.21.29:401][276]LogWorld: UWorld::CleanupWorld for Untitled_3, bSessionEnded=true, bCleanupResources=true
+[2025.11.29-17.21.29:402][276]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.29-17.21.29:431][276]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.11.29-17.21.29:435][276]LogUObjectHash: Compacting FUObjectHashTables data took   1.10ms
+[2025.11.29-17.21.29:440][276]LogStreaming: Display: FlushAsyncLoading(605): 1 QueuedPackages, 0 AsyncPackages
+[2025.11.29-17.21.29:442][276]LogAudio: Display: Audio Device (ID: 1) registered with world 'Untitled_4'.
+[2025.11.29-17.21.29:442][276]LogChaosDD: Creating Chaos Debug Draw Scene for world Untitled_4
+[2025.11.29-17.21.29:492][276]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2025.11.29-17.21.29:520][276]LogUObjectHash: Compacting FUObjectHashTables data took   1.06ms
+[2025.11.29-17.21.29:522][276]Cmd: MAP CHECKDEP NOCLEARLOG
+[2025.11.29-17.21.29:522][276]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.17ms to complete.
+[2025.11.29-17.21.29:546][277]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2025.11.29-17.21.55:951][562]LogSlate: Window 'Save Level As' being destroyed
+[2025.11.29-17.21.56:179][562]LogUObjectHash: Compacting FUObjectHashTables data took   0.87ms
+[2025.11.29-17.21.56:199][562]LogSavePackage: Moving output files for package: /Game/LabExercises/Lecture07Exercise2/Lecture07Exercise2
+[2025.11.29-17.21.56:199][562]LogSavePackage: Moving '../../../../../../Users/pecan/Documents/CGT 215/github/AustinLewisCGT215LabExcercises/CGT215LabExercises/Saved/Lecture07Exercise2C8F609A341CB552B37265CBC715C961C.tmp' to '../../../../../../Users/pecan/Documents/CGT 215/github/AustinLewisCGT215LabExcercises/CGT215LabExercises/Content/LabExercises/Lecture07Exercise2/Lecture07Exercise2.umap'
+[2025.11.29-17.21.56:223][562]LogFileHelpers: Saving map 'Lecture07Exercise2' took 0.258
+[2025.11.29-17.21.56:244][562]LogWorld: UWorld::CleanupWorld for Lecture07Exercise2, bSessionEnded=true, bCleanupResources=true
+[2025.11.29-17.21.56:244][562]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.29-17.21.56:271][562]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.11.29-17.21.56:273][562]LogUObjectHash: Compacting FUObjectHashTables data took   0.90ms
+[2025.11.29-17.21.56:275][562]LogStreaming: Display: FlushAsyncLoading(606): 1 QueuedPackages, 0 AsyncPackages
+[2025.11.29-17.21.56:277][562]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lecture07Exercise2'.
+[2025.11.29-17.21.56:277][562]LogChaosDD: Creating Chaos Debug Draw Scene for world Lecture07Exercise2
+[2025.11.29-17.21.56:325][562]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2025.11.29-17.21.56:350][562]LogUObjectHash: Compacting FUObjectHashTables data took   0.91ms
+[2025.11.29-17.21.56:359][562]Cmd: MAP CHECKDEP NOCLEARLOG
+[2025.11.29-17.21.56:359][562]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.063ms to complete.
+[2025.11.29-17.21.56:654][562]LogContentValidation: Display: Starting to validate 1 assets
+[2025.11.29-17.21.56:654][562]LogContentValidation: Enabled validators:
+[2025.11.29-17.21.56:654][562]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.11.29-17.21.56:654][562]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.11.29-17.21.56:654][562]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.11.29-17.21.56:654][562]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.11.29-17.21.56:654][562]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.11.29-17.21.56:654][562]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.11.29-17.21.56:654][562]AssetCheck: /Game/LabExercises/Lecture07Exercise2/Lecture07Exercise2 Validating asset
+[2025.11.29-17.21.56:680][562]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/pecan/Documents/CGT 215/github/AustinLewisCGT215LabExcercises/CGT215LabExercises/Saved/SourceControl/UncontrolledChangelists.json
+[2025.11.29-17.21.56:691][564]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2025.11.29-17.22.33:940][837]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2025.11.29-17.22.33:940][837]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2025.11.29-17.22.33:940][837]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/LabExercises/Lecture07Exercise2/Lecture07Exercise2.Lecture07Exercise2:PersistentLevel.StaticMeshActor_1
+[2025.11.29-17.22.33:941][837]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/LabExercises/Lecture07Exercise2/Lecture07Exercise2.Lecture07Exercise2:PersistentLevel.StaticMeshActor_1
+[2025.11.29-17.22.35:047][898]LogUObjectHash: Compacting FUObjectHashTables data took   0.91ms
+[2025.11.29-17.22.35:052][898]LogEditorActor: Deleted 0 Actors (0.043 secs)
+[2025.11.29-17.22.35:056][898]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2025.11.29-17.22.35:056][898]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2025.11.29-17.22.35:057][898]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/LabExercises/Lecture07Exercise2/Lecture07Exercise2.Lecture07Exercise2:PersistentLevel.StaticMeshActor_2
+[2025.11.29-17.22.35:058][898]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/LabExercises/Lecture07Exercise2/Lecture07Exercise2.Lecture07Exercise2:PersistentLevel.StaticMeshActor_2
+[2025.11.29-17.22.37:777][ 53]Cmd: CAMERA ALIGN ACTIVEVIEWPORTONLY
+[2025.11.29-17.23.09:553][358]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2490.477539
+[2025.11.29-17.23.09:679][365]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.11.29-17.23.09:679][365]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2490.593994, Update Interval: 331.775269
+[2025.11.29-17.23.28:922][115]LogAssetEditorSubsystem: Opening Asset editor for LevelScriptBlueprint /Game/LabExercises/Lecture07Exercise2/Lecture07Exercise2.Lecture07Exercise2:PersistentLevel.Lecture07Exercise2
+[2025.11.29-17.23.28:923][115]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_9
+[2025.11.29-17.23.32:359][285]LogSlate: Window 'Lecture07Exercise2' being destroyed
+[2025.11.29-17.25.15:109][565]LogEditorTransaction: Undo Move Nodes
+[2025.11.29-17.25.18:745][634]LogEditorTransaction: Undo Add Node
+[2025.11.29-17.26.34:486][741]LogStreaming: Display: FlushAsyncLoading(607): 1 QueuedPackages, 0 AsyncPackages
+[2025.11.29-17.26.40:220][ 57]LogStreaming: Display: FlushAsyncLoading(608): 1 QueuedPackages, 0 AsyncPackages
+[2025.11.29-17.26.46:765][434]LogStreaming: Display: FlushAsyncLoading(609): 1 QueuedPackages, 0 AsyncPackages
+[2025.11.29-17.26.48:214][515]LogUObjectHash: Compacting FUObjectHashTables data took   1.09ms
+[2025.11.29-17.26.48:964][557]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.11.29-17.26.49:122][557]LogUObjectHash: Compacting FUObjectHashTables data took   0.91ms
+[2025.11.29-17.26.49:140][557]LogSavePackage: Moving output files for package: /Game/LabExercises/Lecture07Exercise2/Lecture07Exercise2
+[2025.11.29-17.26.49:141][557]LogSavePackage: Moving '../../../../../../Users/pecan/Documents/CGT 215/github/AustinLewisCGT215LabExcercises/CGT215LabExercises/Saved/Lecture07Exercise2ABCA565B40D5D4CE71DE3EAF091CDB64.tmp' to '../../../../../../Users/pecan/Documents/CGT 215/github/AustinLewisCGT215LabExcercises/CGT215LabExercises/Content/LabExercises/Lecture07Exercise2/Lecture07Exercise2.umap'
+[2025.11.29-17.26.49:150][557]LogFileHelpers: Saving map 'Lecture07Exercise2' took 0.075
+[2025.11.29-17.26.49:164][557]LogFileHelpers: InternalPromptForCheckoutAndSave took 201.418 ms (total: 1.26 sec)
+[2025.11.29-17.26.49:328][557]LogContentValidation: Display: Starting to validate 1 assets
+[2025.11.29-17.26.49:328][557]LogContentValidation: Enabled validators:
+[2025.11.29-17.26.49:328][557]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.11.29-17.26.49:328][557]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.11.29-17.26.49:328][557]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.11.29-17.26.49:328][557]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.11.29-17.26.49:328][557]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.11.29-17.26.49:328][557]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.11.29-17.26.49:328][557]AssetCheck: /Game/LabExercises/Lecture07Exercise2/Lecture07Exercise2 Validating asset
+[2025.11.29-17.26.52:094][710]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.11.29-17.26.52:101][710]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.11.29-17.26.52:103][710]LogPlayLevel: Creating play world package: /Game/LabExercises/Lecture07Exercise2/UEDPIE_0_Lecture07Exercise2
+[2025.11.29-17.26.52:106][710]LogPlayLevel: PIE: StaticDuplicateObject took: (0.002342s)
+[2025.11.29-17.26.52:106][710]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/LabExercises/Lecture07Exercise2/Lecture07Exercise2.Lecture07Exercise2 to /Game/LabExercises/Lecture07Exercise2/UEDPIE_0_Lecture07Exercise2.Lecture07Exercise2 (0.002388s)
+[2025.11.29-17.26.52:129][710]LogUObjectHash: Compacting FUObjectHashTables data took   1.02ms
+[2025.11.29-17.26.52:133][710]LogChaosDD: Creating Chaos Debug Draw Scene for world Lecture07Exercise2
+[2025.11.29-17.26.52:135][710]LogPlayLevel: PIE: World Init took: (0.001650s)
+[2025.11.29-17.26.52:136][710]LogAudio: Display: Creating Audio Device:                 Id: 4, Scope: Unique, Realtime: True
+[2025.11.29-17.26.52:136][710]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.11.29-17.26.52:136][710]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.11.29-17.26.52:136][710]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.11.29-17.26.52:136][710]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.11.29-17.26.52:136][710]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.11.29-17.26.52:136][710]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.11.29-17.26.52:136][710]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.11.29-17.26.52:136][710]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.11.29-17.26.52:136][710]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.11.29-17.26.52:136][710]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.11.29-17.26.52:136][710]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.11.29-17.26.52:138][710]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.11.29-17.26.52:221][710]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2025.11.29-17.26.52:221][710]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.11.29-17.26.52:221][710]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.11.29-17.26.52:221][710]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.11.29-17.26.52:222][710]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=4
+[2025.11.29-17.26.52:222][710]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=4
+[2025.11.29-17.26.52:225][710]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=4
+[2025.11.29-17.26.52:225][710]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=4
+[2025.11.29-17.26.52:225][710]LogInit: FAudioDevice initialized with ID 4.
+[2025.11.29-17.26.52:225][710]LogAudio: Display: Audio Device (ID: 4) registered with world 'Lecture07Exercise2'.
+[2025.11.29-17.26.52:225][710]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 4
+[2025.11.29-17.26.52:229][710]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2025.11.29-17.26.52:230][710]LogWorld: Bringing World /Game/LabExercises/Lecture07Exercise2/UEDPIE_0_Lecture07Exercise2.Lecture07Exercise2 up for play (max tick rate 60) at 2025.11.29-11.26.52
+[2025.11.29-17.26.52:230][710]LogWorld: Bringing up level for play took: 0.000851
+[2025.11.29-17.26.52:232][710]LogOnline: OSS: Created online subsystem instance for: :Context_13
+[2025.11.29-17.26.52:236][710]PIE: Server logged in
+[2025.11.29-17.26.52:238][710]PIE: Play in editor total start time 0.139 seconds.
+[2025.11.29-17.26.52:288][711]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2025.11.29-17.26.52:409][713]LogPSOHitching: Encountered 600 PSO creation hitches so far (166 graphics, 434 compute). 0 of them were precached.
+[2025.11.29-17.27.07:335][602]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.11.29-17.27.07:335][602]LogWorld: BeginTearingDown for /Game/LabExercises/Lecture07Exercise2/UEDPIE_0_Lecture07Exercise2
+[2025.11.29-17.27.07:335][602]LogWorld: UWorld::CleanupWorld for Lecture07Exercise2, bSessionEnded=true, bCleanupResources=true
+[2025.11.29-17.27.07:335][602]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.29-17.27.07:337][602]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.11.29-17.27.07:343][602]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.29-17.27.07:370][602]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.11.29-17.27.07:370][602]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 4
+[2025.11.29-17.27.07:370][602]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=4, StreamState=4
+[2025.11.29-17.27.07:372][602]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=4, StreamState=2
+[2025.11.29-17.27.07:379][602]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.11.29-17.27.07:383][602]LogUObjectHash: Compacting FUObjectHashTables data took   1.02ms
+[2025.11.29-17.27.07:451][603]LogPlayLevel: Display: Destroying online subsystem :Context_13
+[2025.11.29-17.27.16:059][969]LogUObjectHash: Compacting FUObjectHashTables data took   0.97ms
+[2025.11.29-17.27.22:002][160]LogUObjectHash: Compacting FUObjectHashTables data took   0.94ms
+[2025.11.29-17.27.22:042][160]LogStall: Shutdown...
+[2025.11.29-17.27.22:042][160]LogStall: Shutdown complete.
+[2025.11.29-17.27.22:109][160]LogWorld: UWorld::CleanupWorld for World_9, bSessionEnded=true, bCleanupResources=true
+[2025.11.29-17.27.22:109][160]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.29-17.27.22:159][160]LogSlate: Window 'CGT215LabExercises - Unreal Editor' being destroyed
+[2025.11.29-17.27.22:486][160]LogUObjectHash: Compacting FUObjectHashTables data took   1.73ms
+[2025.11.29-17.27.22:516][160]Cmd: QUIT_EDITOR
+[2025.11.29-17.27.22:516][161]LogCore: Engine exit requested (reason: UUnrealEdEngine::CloseEditor())
+[2025.11.29-17.27.22:523][161]LogCore: Engine exit requested (reason: EngineExit() was called; note: exit was already requested)
+[2025.11.29-17.27.22:524][161]LogStaticMesh: Abandoning remaining async distance field tasks for shutdown
+[2025.11.29-17.27.22:524][161]LogStaticMesh: Abandoning remaining async card representation tasks for shutdown
+[2025.11.29-17.27.22:524][161]LogWorld: UWorld::CleanupWorld for Lecture07Exercise2, bSessionEnded=true, bCleanupResources=true
+[2025.11.29-17.27.22:525][161]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.29-17.27.22:536][161]LogTedsSettings: UTedsSettingsEditorSubsystem::Deinitialize
+[2025.11.29-17.27.22:536][161]LogStylusInput: Shutting down StylusInput subsystem.
+[2025.11.29-17.27.22:538][161]LogLevelSequenceEditor: LevelSequenceEditor subsystem deinitialized.
+[2025.11.29-17.27.22:547][161]LogWorld: UWorld::CleanupWorld for World_1, bSessionEnded=true, bCleanupResources=true
+[2025.11.29-17.27.22:547][161]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.29-17.27.22:552][161]LogWorld: UWorld::CleanupWorld for World_0, bSessionEnded=true, bCleanupResources=true
+[2025.11.29-17.27.22:552][161]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.29-17.27.22:555][161]LogWorld: UWorld::CleanupWorld for World_3, bSessionEnded=true, bCleanupResources=true
+[2025.11.29-17.27.22:555][161]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.29-17.27.22:558][161]LogWorld: UWorld::CleanupWorld for World_4, bSessionEnded=true, bCleanupResources=true
+[2025.11.29-17.27.22:558][161]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.29-17.27.22:563][161]LogRuntimeTelemetry: Recording EnginePreExit events
+[2025.11.29-17.27.22:563][161]LogStudioTelemetry: Ended StudioTelemetry Session
+[2025.11.29-17.27.22:571][161]LogAnalytics: Display: [UEEditor.Rocket.Release] AnalyticsET::EndSession
+[2025.11.29-17.27.22:910][161]LogAudio: Display: Beginning Audio Device Manager Shutdown (Module: AudioMixerXAudio2)...
+[2025.11.29-17.27.22:910][161]LogAudio: Display: Destroying 1 Remaining Audio Device(s)...
+[2025.11.29-17.27.22:910][161]LogAudio: Display: Audio Device unregistered from world 'Lecture07Exercise2'.
+[2025.11.29-17.27.22:910][161]LogAudio: Display: Shutting down audio device while 1 references to it are still alive. For more information, compile with INSTRUMENT_AUDIODEVICE_HANDLES.
+[2025.11.29-17.27.22:910][161]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=1, StreamState=4
+[2025.11.29-17.27.22:913][161]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=1, StreamState=2
+[2025.11.29-17.27.22:940][161]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID -1
+[2025.11.29-17.27.22:940][161]LogAudio: Display: Audio Device Manager Shutdown
+[2025.11.29-17.27.22:942][161]LogWindowsTextInputMethodSystem: Activated input method: English (United States) - (Keyboard).
+[2025.11.29-17.27.22:945][161]LogSlate: Slate User Destroyed.  User Index 0, Is Virtual User: 0
+[2025.11.29-17.27.22:945][161]LogExit: Preparing to exit.
+[2025.11.29-17.27.22:989][161]LogUObjectHash: Compacting FUObjectHashTables data took   1.15ms
+[2025.11.29-17.27.22:993][161]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_controls_for_selected_PY.add_controls_for_selected_options' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.11.29-17.27.22:993][161]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_controls_for_selected_PY.add_controls_for_selected' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.11.29-17.27.22:994][161]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_null_above_selected_PY.add_null_above_selected' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.11.29-17.27.22:994][161]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_rotation' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.11.29-17.27.22:994][161]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_all' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.11.29-17.27.22:994][161]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_x' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.11.29-17.27.22:994][161]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_y' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.11.29-17.27.22:994][161]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_z' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.11.29-17.27.22:994][161]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_rotation' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.11.29-17.27.22:994][161]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_scale' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.11.29-17.27.22:994][161]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.search_replace_name_dialog' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.11.29-17.27.22:994][161]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.search_replace_entry' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.11.29-17.27.22:994][161]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.add_prefix_dialog' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.11.29-17.27.22:994][161]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.add_prefix_entry' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.11.29-17.27.22:994][161]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.add_suffix_dialog' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.11.29-17.27.22:994][161]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.add_suffix_entry' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.11.29-17.27.22:994][161]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.do_rename_dialog' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.11.29-17.27.22:994][161]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.do_rename_entry' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.11.29-17.27.22:994][161]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/set_bone_reference_pose_PY.set_bone_reference_pose' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.11.29-17.27.22:994][161]LogPython: Display: Object '/ControlRig/Python/ControlRigWorkflows/workflow_fbik_import_ik_rig_PY.import_ik_rig_options' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.11.29-17.27.22:994][161]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_controls_for_selected_PY.ControlOutputFormat' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.11.29-17.27.23:567][161]LogEditorDataStorage: Deinitializing
+[2025.11.29-17.27.23:722][161]LogDemo: Cleaned up 0 splitscreen connections, owner deletion: enabled
+[2025.11.29-17.27.23:761][161]LogExit: Editor shut down
+[2025.11.29-17.27.23:769][161]LogExit: Transaction tracking system shut down
+[2025.11.29-17.27.24:212][161]LogExit: Object subsystem successfully closed.
+[2025.11.29-17.27.24:229][161]LogShaderCompilers: Display: Shaders left to compile 0
+[2025.11.29-17.27.24:394][161]LogMemoryProfiler: Shutdown
+[2025.11.29-17.27.24:395][161]LogNetworkingProfiler: Shutdown
+[2025.11.29-17.27.24:395][161]LoadingProfiler: Shutdown
+[2025.11.29-17.27.24:395][161]LogTimingProfiler: Shutdown
+[2025.11.29-17.27.24:404][161]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDGenericDebugDrawExtension] ...
+[2025.11.29-17.27.24:404][161]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDAccelerationStructuresExtension] ...
+[2025.11.29-17.27.24:861][161]LogChaosDD: Chaos Debug Draw Shutdown
+[2025.11.29-17.27.24:862][161]RenderDocPlugin: plugin has been unloaded.
+[2025.11.29-17.27.24:877][161]LogHttp: Warning: [FHttpManager::Shutdown] Unbinding delegates for 1 outstanding Http Requests:
+[2025.11.29-17.27.24:878][161]LogHttp: Warning: 	verb=[POST] url=[https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?SessionID=%7B914F529A-4F01-C49D-D2A1-55A8B9C43B0C%7D&AppID=UEEditor.Rocket.Release&AppVersion=5.6.1-44394996%2B%2B%2BUE5%2BRelease-5.6&UserID=c3d9612849d056928026cca8b9e15572%7Caaa3654c7e7b4a949d8401057adb46ce%7C9031899f-ecf2-40d9-87a8-6fcb0ea2d583&AppEnvironment=datacollector-binary&UploadType=eteventstream] refs=[2] status=Processing
+[2025.11.29-17.27.26:436][161]LogEOSShared: FEOSSDKManager::Shutdown EOS_Shutdown Result=[EOS_Success]
+[2025.11.29-17.27.26:436][161]LogNFORDenoise: NFORDenoise function shutting down
+[2025.11.29-17.27.26:452][161]LogIris: FNetObjectFactoryRegistry::UnregisterFactory is unregistering factory: None name: NetActorFactory id: 0
+[2025.11.29-17.27.26:452][161]LogIris: FNetObjectFactoryRegistry::UnregisterFactory is unregistering factory: None name: NetSubObjectFactory id: 1
+[2025.11.29-17.27.26:452][161]LogPakFile: Destroying PakPlatformFile
+[2025.11.29-17.27.26:994][161]LogD3D12RHI: ~FD3D12DynamicRHI
+[2025.11.29-17.27.27:037][161]LogExit: Exiting.
+[2025.11.29-17.27.27:065][161]Log file closed, 11/29/25 11:27:27

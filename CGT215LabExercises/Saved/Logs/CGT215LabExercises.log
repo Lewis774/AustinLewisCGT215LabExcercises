@@ -1619,3 +1619,102 @@ LogConfig: Set CVar [[r.VRS.EnableSoftware:1]]
 [2025.11.29-17.17.36:314][237]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
 		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
 		NumGeometrySegments changed: current: 0 - new: 512
+[2025.11.29-17.18.08:452][797]LogAssetEditorSubsystem: Opening Asset editor for LevelScriptBlueprint /Game/LabExercises/Lecture07Exercise1/Lecture07Exercise1.Lecture07Exercise1:PersistentLevel.Lecture07Exercise1
+[2025.11.29-17.18.08:452][797]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_8
+[2025.11.29-17.18.10:804][920]LogWorld: UWorld::CleanupWorld for World_7, bSessionEnded=true, bCleanupResources=true
+[2025.11.29-17.18.10:804][920]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.29-17.18.10:876][920]LogUObjectHash: Compacting FUObjectHashTables data took   0.87ms
+[2025.11.29-17.20.23:979][954]LogUObjectHash: Compacting FUObjectHashTables data took   1.17ms
+[2025.11.29-17.20.24:748][998]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.11.29-17.20.24:890][998]LogUObjectHash: Compacting FUObjectHashTables data took   0.88ms
+[2025.11.29-17.20.24:925][998]LogSavePackage: Moving output files for package: /Game/LabExercises/Lecture07Exercise1/Lecture07Exercise1
+[2025.11.29-17.20.24:926][998]LogSavePackage: Moving '../../../../../../Users/pecan/Documents/CGT 215/github/AustinLewisCGT215LabExcercises/CGT215LabExercises/Saved/Lecture07Exercise1DAFBC7034A706DAA45B658B3EE85D602.tmp' to '../../../../../../Users/pecan/Documents/CGT 215/github/AustinLewisCGT215LabExcercises/CGT215LabExercises/Content/LabExercises/Lecture07Exercise1/Lecture07Exercise1.umap'
+[2025.11.29-17.20.24:934][998]LogFileHelpers: Saving map 'Lecture07Exercise1' took 0.088
+[2025.11.29-17.20.24:947][998]LogFileHelpers: InternalPromptForCheckoutAndSave took 199.068 ms (total: 1.06 sec)
+[2025.11.29-17.20.25:097][998]LogContentValidation: Display: Starting to validate 1 assets
+[2025.11.29-17.20.25:097][998]LogContentValidation: Enabled validators:
+[2025.11.29-17.20.25:097][998]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.11.29-17.20.25:097][998]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.11.29-17.20.25:097][998]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.11.29-17.20.25:097][998]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.11.29-17.20.25:097][998]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.11.29-17.20.25:097][998]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.11.29-17.20.25:097][998]AssetCheck: /Game/LabExercises/Lecture07Exercise1/Lecture07Exercise1 Validating asset
+[2025.11.29-17.20.32:508][184]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.11.29-17.20.32:515][184]LogPlayLevel: [PlayLevel] Compiling PROTO_BP_AnimBlueprint_0 before play...
+[2025.11.29-17.20.32:542][184]LogUObjectHash: Compacting FUObjectHashTables data took   0.92ms
+[2025.11.29-17.20.32:543][184]LogPlayLevel: PlayLevel: Blueprint regeneration took 29 ms (1 blueprints)
+[2025.11.29-17.20.32:543][184]LogPlayLevel: Creating play world package: /Game/LabExercises/Lecture07Exercise1/UEDPIE_0_Lecture07Exercise1
+[2025.11.29-17.20.32:546][184]LogPlayLevel: PIE: StaticDuplicateObject took: (0.002103s)
+[2025.11.29-17.20.32:546][184]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/LabExercises/Lecture07Exercise1/Lecture07Exercise1.Lecture07Exercise1 to /Game/LabExercises/Lecture07Exercise1/UEDPIE_0_Lecture07Exercise1.Lecture07Exercise1 (0.002139s)
+[2025.11.29-17.20.32:574][184]LogUObjectHash: Compacting FUObjectHashTables data took   0.89ms
+[2025.11.29-17.20.32:575][184]LogChaosDD: Creating Chaos Debug Draw Scene for world Lecture07Exercise1
+[2025.11.29-17.20.32:577][184]LogPlayLevel: PIE: World Init took: (0.001764s)
+[2025.11.29-17.20.32:578][184]LogAudio: Display: Creating Audio Device:                 Id: 3, Scope: Unique, Realtime: True
+[2025.11.29-17.20.32:578][184]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.11.29-17.20.32:578][184]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.11.29-17.20.32:578][184]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.11.29-17.20.32:578][184]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.11.29-17.20.32:578][184]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.11.29-17.20.32:578][184]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.11.29-17.20.32:578][184]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.11.29-17.20.32:578][184]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.11.29-17.20.32:578][184]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.11.29-17.20.32:578][184]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.11.29-17.20.32:578][184]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.11.29-17.20.32:580][184]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.11.29-17.20.32:681][184]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2025.11.29-17.20.32:681][184]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.11.29-17.20.32:681][184]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.11.29-17.20.32:681][184]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.11.29-17.20.32:682][184]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=3
+[2025.11.29-17.20.32:682][184]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=3
+[2025.11.29-17.20.32:684][184]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=3
+[2025.11.29-17.20.32:685][184]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=3
+[2025.11.29-17.20.32:685][184]LogInit: FAudioDevice initialized with ID 3.
+[2025.11.29-17.20.32:685][184]LogAudio: Display: Audio Device (ID: 3) registered with world 'Lecture07Exercise1'.
+[2025.11.29-17.20.32:685][184]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 3
+[2025.11.29-17.20.32:688][184]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2025.11.29-17.20.32:689][184]LogWorld: Bringing World /Game/LabExercises/Lecture07Exercise1/UEDPIE_0_Lecture07Exercise1.Lecture07Exercise1 up for play (max tick rate 60) at 2025.11.29-11.20.32
+[2025.11.29-17.20.32:691][184]LogWorld: Bringing up level for play took: 0.002948
+[2025.11.29-17.20.32:694][184]LogOnline: OSS: Created online subsystem instance for: :Context_11
+[2025.11.29-17.20.32:699][184]PIE: Server logged in
+[2025.11.29-17.20.32:701][184]PIE: Play in editor total start time 0.188 seconds.
+[2025.11.29-17.20.32:748][185]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2025.11.29-17.20.32:892][186]LogPSOHitching: Encountered 550 PSO creation hitches so far (140 graphics, 410 compute). 0 of them were precached.
+[2025.11.29-17.20.32:892][186]LogPSOHitching: Encountered 550 PSO creation hitches so far (140 graphics, 410 compute). 0 of them were precached.
+[2025.11.29-17.20.34:285][259]LogBlueprintUserMessages: [Lecture07Exercise1_C_0] Attack:7
+[2025.11.29-17.20.34:698][284]LogBlueprintUserMessages: [Lecture07Exercise1_C_0] Attack:8
+[2025.11.29-17.20.34:865][294]LogBlueprintUserMessages: [Lecture07Exercise1_C_0] Attack:10
+[2025.11.29-17.20.35:032][304]LogBlueprintUserMessages: [Lecture07Exercise1_C_0] Attack:8
+[2025.11.29-17.20.35:198][314]LogBlueprintUserMessages: [Lecture07Exercise1_C_0] Attack:12
+[2025.11.29-17.20.35:349][323]LogBlueprintUserMessages: [Lecture07Exercise1_C_0] Attack:5
+[2025.11.29-17.20.35:498][332]LogBlueprintUserMessages: [Lecture07Exercise1_C_0] Attack:7
+[2025.11.29-17.20.35:681][343]LogBlueprintUserMessages: [Lecture07Exercise1_C_0] Attack:6
+[2025.11.29-17.20.35:865][354]LogBlueprintUserMessages: [Lecture07Exercise1_C_0] Attack:9
+[2025.11.29-17.20.36:015][363]LogBlueprintUserMessages: [Lecture07Exercise1_C_0] Attack:8
+[2025.11.29-17.20.36:172][372]LogBlueprintUserMessages: [Lecture07Exercise1_C_0] Attack:4
+[2025.11.29-17.20.36:357][383]LogBlueprintUserMessages: [Lecture07Exercise1_C_0] Attack:11
+[2025.11.29-17.20.36:523][393]LogBlueprintUserMessages: [Lecture07Exercise1_C_0] Attack:11
+[2025.11.29-17.20.36:705][404]LogBlueprintUserMessages: [Lecture07Exercise1_C_0] Attack:7
+[2025.11.29-17.20.36:872][414]LogBlueprintUserMessages: [Lecture07Exercise1_C_0] Attack:6
+[2025.11.29-17.20.37:072][426]LogBlueprintUserMessages: [Lecture07Exercise1_C_0] Attack:6
+[2025.11.29-17.20.37:224][435]LogBlueprintUserMessages: [Lecture07Exercise1_C_0] Attack:4
+[2025.11.29-17.20.37:373][444]LogBlueprintUserMessages: [Lecture07Exercise1_C_0] Attack:6
+[2025.11.29-17.20.37:525][453]LogBlueprintUserMessages: [Lecture07Exercise1_C_0] Attack:10
+[2025.11.29-17.20.37:659][461]LogBlueprintUserMessages: [Lecture07Exercise1_C_0] Attack:7
+[2025.11.29-17.20.39:322][559]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.11.29-17.20.39:322][559]LogWorld: BeginTearingDown for /Game/LabExercises/Lecture07Exercise1/UEDPIE_0_Lecture07Exercise1
+[2025.11.29-17.20.39:322][559]LogWorld: UWorld::CleanupWorld for Lecture07Exercise1, bSessionEnded=true, bCleanupResources=true
+[2025.11.29-17.20.39:322][559]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.29-17.20.39:327][559]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.11.29-17.20.39:331][559]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.11.29-17.20.39:356][559]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.11.29-17.20.39:356][559]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 3
+[2025.11.29-17.20.39:356][559]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=3, StreamState=4
+[2025.11.29-17.20.39:358][559]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=3, StreamState=2
+[2025.11.29-17.20.39:363][559]LogUObjectHash: Compacting FUObjectHashTables data took   0.90ms
+[2025.11.29-17.20.39:432][561]LogPlayLevel: Display: Destroying online subsystem :Context_11
+[2025.11.29-17.20.46:103][944]LogUObjectHash: Compacting FUObjectHashTables data took   0.97ms
